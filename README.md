@@ -6,6 +6,14 @@ This repository contains the source code for my professional resume, built using
 
 - **Docker**: Ensure Docker is installed and running on your machine.
 
+## Setup
+
+The build process uses the `texlive/texlive` Docker image. While the build command will automatically pull this image if it's missing, you can pre-fetch it manually (note: this image is large):
+
+```bash
+docker pull texlive/texlive
+```
+
 ## Quick Start
 
 To generate the PDF resume, simply run:
