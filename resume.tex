@@ -1,0 +1,153 @@
+\documentclass[letterpaper,11pt]{article}
+
+\usepackage{latexsym}
+\usepackage[empty]{fullpage}
+\usepackage{titlesec}
+\usepackage{marvosym}
+\usepackage[usenames,dvipsnames]{color}
+\usepackage{verbatim}
+\usepackage{enumitem}
+\usepackage[hidelinks]{hyperref}
+\usepackage{fancyhdr}
+\usepackage[english]{babel}
+\usepackage{tabularx}
+\input{glyphtounicode}
+
+\pagestyle{fancy}
+\fancyhf{} % clear all header and footer fields
+\fancyfoot{}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0pt}
+
+% Adjust margins
+\addtolength{\oddsidemargin}{-0.5in}
+\addtolength{\evensidemargin}{-0.5in}
+\addtolength{\textwidth}{1in}
+\addtolength{\topmargin}{-.5in}
+\addtolength{\textheight}{1.0in}
+
+\urlstyle{same}
+
+\raggedbottom
+\raggedright
+\setlength{\tabcolsep}{0in}
+
+% Sections formatting
+\titleformat{\section}{
+  \vspace{-4pt}\scshape\raggedright\large
+}{}{0em}{}[\color{black}\titlerule \vspace{-5pt}]
+
+% Custom commands
+\newcommand{\resumeItem}[1]{
+  \item\small{
+    {#1 \vspace{-2pt}}
+  }
+}
+
+\newcommand{\resumeSubheading}[4]{
+  \vspace{-1pt}\item
+    \begin{tabular*}{0.97\textwidth}[t]{l@{\extracolsep{\fill}}r}
+      \textbf{#1} & #2 \\
+      \textit{\small#3} & \textit{\small #4} \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeSubItem}[2]{\resumeItem{#1}\vspace{-4pt}}
+
+\renewcommand{\labelitemi}{$\bullet$}
+\renewcommand{\labelitemii}{$\circ$}
+
+\newcommand{\resumeSubHeadingListStart}{\begin{itemize}[leftmargin=0.15in, label={}]}
+\newcommand{\resumeSubHeadingListEnd}{\end{itemize}}
+\newcommand{\resumeItemListStart}{\begin{itemize}}
+\newcommand{\resumeItemListEnd}{\end{itemize}\vspace{-5pt}}
+
+\begin{document}
+
+%----------HEADING-----------------
+\begin{center}
+    \textbf{\Huge \scshape Chris Vo} \\ \vspace{1pt}
+    (714) 326-3046 $|$ \href{mailto:chrisanhvo@gmail.com}{chrisanhvo@gmail.com} $|$ \href{https://linkedin.com/in/chrisanhvo}{linkedin.com/in/chrisanhvo}
+\end{center}
+
+
+%-----------EXPERIENCE-----------------
+\section{Employment History}
+  \resumeSubHeadingListStart
+
+    \resumeSubheading
+      {RIVIAN}{Dec 2020 -- Present}
+      {Staff AWS DevOps Engineer}{}
+      \resumeItemListStart
+        \resumeItem{\textbf{AI Voice Agent Integration:} Developed an intelligent ITSM voice agent using \textbf{TypeScript}, \textbf{AWS Lambda}, and \textbf{AWS Bedrock} (Anthropic Claude). Leveraged the \textbf{AI SDK} to orchestrate conversation flows that automate incident creation in ServiceNow by transcribing calls and extracting intent, significantly reducing manual triage time.}
+        \resumeItem{\textbf{Automated Ticket Triage System:} Built an AI-powered triage pipeline using \textbf{TypeScript} and \textbf{Vertex AI} to ingest tickets into Databricks. Utilized the \textbf{AI SDK} to auto-tag incidents with 95\% accuracy (e.g., FinOps, IAM, Networking) and route them to correct engineering teams, streamlining cloud operations support.}
+        \resumeItem{\textbf{Enterprise AI \& Data Platforms:} Architected and deployed the infrastructure for Rivian's Enterprise Search (Glean) and data platforms (Hex, Databricks) across Corporate and Joint Venture environments. Managed complex AWS CloudFormation stacks, resolved cross-account IAM permission models, and scaled Azure OpenAI integrations to support production RAG workloads.}
+        \resumeItem{\textbf{HPC \& ML Workloads:} Managed High-Performance Computing (HPC) systems with AWS ParallelCluster. Developed bespoke Python automation to monitor GPU metrics and dynamically scale ECS/EKS clusters, optimizing cost and performance for machine learning models.}
+        \resumeItem{\textbf{CI/CD \& Automation:} Led the migration of critical deployment pipelines to GitLab CI/CD (Enterprise \& On-Premise), implementing OIDC authentication and automating cross-account DNS management with AWS Lambda and CloudFormation.}
+        \resumeItem{\textbf{Infrastructure as Code \& Tooling:} Developed \texttt{create-rivian-bedrock-app}, a \textbf{TypeScript} CLI tool using the \textbf{AI SDK} that standardizes \textbf{AWS Bedrock} project scaffolding, enabling engineers to rapidly deploy GenAI applications with built-in security and compliance defaults. Maintained robust deployment pipelines using the AWS Deployment Framework (ADF).}
+      \resumeItemListEnd
+
+    \resumeSubheading
+      {Experian}{Jul 2019 -- Nov 2020}
+      {Sr. Cloud Application Engineer}{}
+      \resumeItemListStart
+        \resumeItem{\textbf{Cloud Automation:} Provided advanced DevOps solutions with a primary focus on leveraging AWS technologies and Python scripting to drive operational excellence and automation.}
+        \resumeItem{\textbf{Infrastructure Solutions:} Designed and implemented tailored, secure infrastructure solutions on AWS, ensuring high scalability and adherence to performance benchmarks for financial services clients.}
+        \resumeItem{\textbf{Reliability Engineering:} Contributed to SRE initiatives by participating in on-call rotations and delivering critical support for production infrastructure to guarantee uptime and reliability.}
+      \resumeItemListEnd
+
+    \resumeSubheading
+      {Onica, a RackSpace company}{Jun 2015 -- Jun 2019}
+      {Cloud Support Engineer}{}
+      \resumeItemListStart
+        \resumeItem{\textbf{MSP DevOps:} Delivered advanced DevOps and cloud architecture solutions for a diverse portfolio of clients as a key member of the Managed Service Provider team.}
+        \resumeItem{\textbf{Scalable Architecture:} Developed and implemented secure, scalable AWS infrastructure, ensuring systems met rigorous performance and compliance requirements.}
+        \resumeItem{\textbf{Production Support:} Provided 24/7 critical support and site reliability engineering for production environments, maintaining high availability for customer systems.}
+      \resumeItemListEnd
+
+  \resumeSubHeadingListEnd
+
+
+%-----------PROJECTS-----------------
+\section{Personal Projects}
+  \resumeSubHeadingListStart
+    \resumeSubheading
+      {CatholicBench}{2025}
+      {Creator \& Developer}{}
+      \resumeItemListStart
+        \resumeItem{\textbf{AI Evaluation Benchmark:} Designed and implemented a comprehensive evaluation framework for Large Language Models (LLMs) to assess their alignment with Catholic theology and pastoral care, testing across 600+ doctrinal scenarios.}
+        \resumeItem{\textbf{Technical Implementation:} Built a dual-axis scoring system evaluating "Doctrinal Fidelity" and "Pastoral Charity," utilizing an automated judge system to grade complex open-ended responses from top-tier models (GPT-4, Claude 3.5, Gemini Pro).}
+      \resumeItemListEnd
+
+    \resumeSubheading
+      {ShoreViz}{2024 -- Present}
+      {Founder \& Lead Engineer}{}
+      \resumeItemListStart
+        \resumeItem{\textbf{Marine Forecasting Platform:} Built and launched \href{https://shoreviz.com}{shoreviz.com}, a full-stack web application providing real-time underwater visibility and dive condition forecasts for shore divers, processing complex oceanographic data.}
+        \resumeItem{\textbf{AI-Driven Predictions:} Developed predictive models integrating wave height, swell period, wind speed, and current data to estimate underwater visibility, leveraging AI to synthesize multi-source environmental metrics into actionable "Dive/No-Dive" recommendations.}
+      \resumeItemListEnd
+  \resumeSubHeadingListEnd
+
+%-----------EDUCATION-----------------
+\section{Education}
+  \resumeSubHeadingListStart
+    \resumeSubheading
+      {Western Governor University}{Class of 2019}
+      {Bachelor of Science, Cybersecurity and Information Assurance}{}
+      \resumeItemListStart
+      \resumeItem{\textbf{Relevant Coursework:} Network Forensics, Cyber Crime, Database Security, Ethical Hacking, Penetration Testing, Vulnerability Analysis, Malware Analysis, Network Intrusion Detection}
+      \resumeItemListEnd
+  \resumeSubHeadingListEnd
+
+%-----------CERTIFICATIONS-----------------
+\section{Professional Certifications}
+ \begin{itemize}[leftmargin=0.15in, label={}]
+    \small{\item{
+     \textbf{AWS Certified:} DevOps Engineer - Professional, Solutions Architect - Professional, SysOps Administrator - Associate, Developer - Associate, Solutions Architect - Associate \\
+     \textbf{Kubernetes:} Certified Kubernetes Administrator \\
+     \textbf{Security:} Systems Security Certified Practitioner (SSCP), EC-Council Certified Encryption Specialist (ECES) \\
+     \textbf{CompTIA:} CySA+, Security+, Network+, Project+, Pentest+, A+
+    }}
+ \end{itemize}
+
+\end{document}
